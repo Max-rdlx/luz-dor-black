@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Paul Gaultier Ultra Male Edt</title>
+
+    <!-- 🔹 Estilos globales -->
+    <link rel="stylesheet" href="../inicio-perfumes/style.css">
+
+    <!-- 🔹 Estilos específicos -->
+    <link rel="stylesheet" href="../css/yvez.css">
+
+    <!-- 🔹 Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <a href="../index.html" class="home-link">Perfumes de Elite</a>
+        </div>
+
+        <button class="cart-icon" id="open-cart">
+            <i class="fas fa-shopping-cart"></i> 
+            <span id="cart-count">0</span>
+        </button>
+    </nav>
+
+    <!-- SIDEBAR DEL CARRITO -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-total">
+            <h3>Total: <span id="cart-total">$0.00</span></h3>
+            <button class="checkout-btn">Realizar Compra</button>
+        </div>
+    </div>
+
+    <!-- PRODUCTO -->
+    <main class="product-detail">
+        <div class="product-image">
+            <div class="gallery-main">
+                <img id="mainImage" src="../imagenes/jean1.jpg" alt="Jean Paul Gaultier Ultra Male Edt">
+            </div>
+
+            <div class="gallery-thumbs">
+                <button class="thumb" data-src="../imagenes/jean1.jpg">
+                    <img src="../imagenes/jean1.jpg" alt="">
+                </button>
+
+                <button class="thumb" data-src="../imagenes/jean2.jpg">
+                    <img src="../imagenes/jean2.jpg" alt="">
+                </button>
+
+                <button class="thumb" data-src="../imagenes/jean3.jpg">
+                    <img src="../imagenes/jean3.jpg" alt="Jean Paul Gaultier - imagen 3">
+                </button>
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Jean Paul Gaultier Ultra Male Edt</h1>
+            <p class="price">$75.00</p>
+
+            <div class="product-description">
+                <h2>Descripción</h2>
+                <p>Fragancia dulce, intensa y seductora con notas de pera, lavanda, vainilla y maderas. Un aroma audaz y provocador que destaca en cualquier ocasión.</p>
+
+                <h3>Notas</h3>
+                <ul>
+                    <li><strong>Salida:</strong> Bergamota de Calabria</li>
+                    <li><strong>Corazón:</strong> Pimienta y lavanda</li>
+                    <li><strong>Fondo:</strong> Ambroxan, madera de cedro</li>
+                </ul>
+            </div>
+
+            <button class="add-to-cart"
+                data-id="8"
+                data-name="Jean Paul Gaultier Ultra Male Edt"
+                data-price="75.00">
+                Agregar al Carrito
+            </button>
+
+            <a href="../inicio-perfumes/index.html" class="view-details">Volver al Inicio</a>
+        </div>
+    </main>
+
+    <!-- JS del carrito -->
+    <script src="../js/cart.js"></script>
+
+</body>
+</html>
