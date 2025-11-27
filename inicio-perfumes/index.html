@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumes de Elite - Tienda Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo"><span class="gold">Luz d’Or</span></div>
+
+        <!-- 🔍 Barra de búsqueda -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar perfume...">
+            <button id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="cart-icon"><i class="fas fa-shopping-cart"></i> <span id="cart-count">0</span></div>
+    </nav>
+
+    <header class="hero">
+        <h1>catalogo</h1>
+        
+    </header>
+        <main class="products-grid" id="product-list">
+            <!-- El catálogo se genera dinámicamente por `catalog.js` -->
+        </main>
+        
+            <!-- Carrito lateral (agregado para que el carrito funcione en esta página) -->
+            <aside id="cart-sidebar" class="cart-sidebar" aria-hidden="true">
+                <div class="cart-header">
+                    <h2>Tu Carrito</h2>
+                    <button class="close-cart" aria-label="Cerrar carrito">×</button>
+                </div>
+                <div id="cart-items" class="cart-items"></div>
+                <div class="cart-total">
+                    <h3>Total: <span id="cart-total">$0.00</span></h3>
+                    <button class="checkout-btn">Realizar Compra</button>
+                </div>
+            </aside>
+
+        <div class="back-wrap">
+            <a href="../index.html" class="back-home btn">← Volver al Inicio</a>
+        </div>
+    <script src="../js/cart.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

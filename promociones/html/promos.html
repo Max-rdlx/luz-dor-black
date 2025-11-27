@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Promociones - Luz d'Or</title>
+	<link rel="stylesheet" href="../css/promos.theme.css" />
+</head>
+<body>
+	<header class="site-header" role="banner">
+		<div class="header-inner">
+			<div class="header-left" style="display:flex;align-items:center;gap:12px">
+				<div class="logo"><span class="gold">Luz d’Or</span></div>
+				<button class="btn-back" onclick="location.href='../../index.html'" aria-label="Ir a inicio">← Inicio</button>
+			</div>
+			<div class="header-right" style="display:flex;align-items:center">
+				<button id="cart-toggle" class="cart-toggle" aria-expanded="false" aria-controls="cart-sidebar" aria-label="Abrir carrito">
+					<span class="cart-emoji">🛒</span>
+					<span id="cart-count" class="cart-count">0</span>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main class="main" id="main">
+		<section class="hero">
+			<h1>Promociones Exclusivas</h1>
+			<p class="lead">Ofertas seleccionadas — aprovecha 2x1, 3x2 y descuentos especiales.</p>
+		</section>
+
+		<section class="promos" aria-label="Promociones">
+			<div class="promos-grid" id="promos-grid">
+				<!-- Generado dinámicamente por JS -->
+			</div>
+		</section>
+	</main>
+
+	<!-- Cart sidebar — misma estructura que en perfumes para sincronizar -->
+	<aside id="cart-sidebar" class="cart-sidebar" aria-hidden="true">
+		<div class="cart-header">
+			<h2>Tu carrito</h2>
+			<button id="cart-close" class="cart-close" aria-label="Cerrar carrito">×</button>
+		</div>
+		<div id="cart-items" class="cart-items" role="region" aria-live="polite"></div>
+		<div class="cart-footer">
+			<div class="cart-sum">Total: <strong id="cart-total">$0.00</strong></div>
+			<div class="cart-actions">
+				<button id="checkout-btn" class="checkout-btn">Finalizar compra</button>
+			</div>
+		</div>
+	</aside>
+
+	<!-- Scripts: carrito global, promos page helpers, catálogo (para precios), e inicializador de promos -->
+	<script src="../../js/cart.js"></script>
+	<script src="../js/promos.js"></script>
+	<script src="../../inicio-perfumes/catalog.js"></script>
+	<script src="../js/promos-init.js"></script>
+	<script>
+		// Sticky header effect on scroll
+		window.addEventListener('scroll', function() {
+			const header = document.querySelector('.site-header');
+			if (window.scrollY > 0) {
+				header.classList.add('scrolled');
+			} else {
+				header.classList.remove('scrolled');
+			}
+		});
+	</script>
+</body>
+</html>
+
